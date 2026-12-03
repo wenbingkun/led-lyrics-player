@@ -16,8 +16,10 @@ Thumbs.db
 *.log
 tmp/
 
-# AI assistant notes
-AGENTS.md
+# AI assistant local notes & secrets
+.local/
+.env*
+redact.local.txt
 GEMINI.md
 CLAUDE.md
 
