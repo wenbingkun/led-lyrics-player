@@ -51,5 +51,5 @@ Tauri 构建只在 GitHub Actions 里做：workflow 把 `index.html`、`css/`、
 - DOM id / class 与 `index.html`、`css/style.css` 保持一致。
 - 生产代码不引入外部依赖。
 - 提交信息：历史上是简短的英文祈使句（如 "Redesign control panel with tab navigation"），沿用即可。
-- 协作流程：方案、实现、审核、合并和发布动态分配，任何 AI 代理均可接手；同一工作区同一时间只允许一个代理写入，默认在主工作区操作，仅在真并行写入、主工作区不可打断或用户明确要求时使用独立 `git worktree`（用完清理）。中高风险改动在 commit/push 前须经独立只读会话审核通过（`APPROVE`），低风险明确改动跑完测试即可；合并须经用户当次明确授权。
+- 协作、分支与授权（对齐全局 `core.md` §4–5）：工作区与 `git worktree` 准入、风险分级独立只读审校遵循全局 `core.md`。本仓为**公开仓库**（默认分支 `master`），默认一律切功能分支提交并开 PR（禁止直推 `master`），有 CI 时须全绿且获用户当次明确授权后再合并；推送、发布与删分支亦须用户当次明确授权。
 - 私有临时材料放 `.local/`（不纳入 Git），不写入本文件。
